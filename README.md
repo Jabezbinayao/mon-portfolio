@@ -30,7 +30,7 @@ npm run preview
 
 ## Editing Content
 
-All text, links, education history, skills, project details, and image paths live in a single data file:
+All text, links, education history, skills, project details, CV download path (`cvData`), and image paths live in a single data file:
 
 - `src/data/content.js`
 
