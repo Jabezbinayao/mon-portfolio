@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { ArrowRight, Mail, Sparkles } from 'lucide-react';
-import { heroData } from '../data/content';
+import { heroData, cvData } from '../data/content';
 import Icon from './Icon';
 
 export default function Hero() {
@@ -81,6 +81,15 @@ export default function Hero() {
             >
               <Mail className="h-5 w-5" aria-hidden="true" />
               <span>{heroData.secondaryCta.label}</span>
+            </a>
+
+            <a
+              href={cvData.href}
+              download={cvData.filename}
+              className="pop-btn inline-flex items-center gap-2 rounded-xl border-2 border-[#2D3142] bg-[#F8F9FA] px-5 py-3.5 text-base font-bold text-[#2D3142] shadow-[4px_4px_0_#1A5FD7] hover:bg-white focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1A5FD7] focus-visible:ring-offset-2 sm:text-lg"
+            >
+              <Icon name="download" size={22} lazy={false} />
+              <span>{cvData.label}</span>
             </a>
           </div>
         </motion.div>
