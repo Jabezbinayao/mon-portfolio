@@ -143,6 +143,12 @@ export const projectsData = {
   },
 };
 
+export const cvData = {
+  label: 'Download CV',
+  href: '/Rimond-Jabez-Binayao-CV.pdf',
+  filename: 'Rimond-Jabez-Binayao-CV.pdf',
+};
+
 export const openToWorkData = {
   badge: 'AVAILABILITY',
   heading: 'Currently open to internships and entry-level opportunities',
