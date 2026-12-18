@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#F8F9FA"/>
+  <!-- Top Bar -->
+  <rect width="800" height="64" fill="#2D3142"/>
+  <text x="36" y="39" fill="#FFFFFF" font-family="sans-serif" font-weight="700" font-size="20">BULIGQuest — Teacher Progress Monitor</text>
+  <rect x="612" y="18" width="156" height="28" rx="14" fill="#F26327"/>
+  <text x="690" y="37" fill="#FFFFFF" font-family="monospace" font-weight="700" font-size="12" text-anchor="middle">GRADE 3 • SECTION A</text>
+
+  <!-- Stat Cards -->
+  <rect x="44" y="92" width="224" height="106" rx="14" fill="#FFFFFF" stroke="#2D3142" stroke-width="3"/>
+  <text x="68" y="124" fill="#2D3142" opacity="0.7" font-family="monospace" font-size="12">ACTIVE LEARNERS</text>
+  <text x="68" y="168" fill="#2D3142" font-family="sans-serif" font-weight="800" font-size="34">32 / 34</text>
+
+  <rect x="288" y="92" width="224" height="106" rx="14" fill="#1A5FD7" stroke="#2D3142" stroke-width="3"/>
+  <text x="312" y="124" fill="#FFFFFF" opacity="0.85" font-family="monospace" font-size="12">AVG. LESSON SCORE</text>
+  <text x="312" y="168" fill="#FFFFFF" font-family="sans-serif" font-weight="800" font-size="34">88.4%</text>
+
+  <rect x="532" y="92" width="224" height="106" rx="14" fill="#FFFFFF" stroke="#2D3142" stroke-width="3"/>
+  <text x="556" y="124" fill="#2D3142" opacity="0.7" font-family="monospace" font-size="12">INTERVENTION QUEUE</text>
+  <text x="556" y="168" fill="#F26327" font-family="sans-serif" font-weight="800" font-size="34">4 Pupils</text>
+
+  <!-- Student Rows Table -->
+  <rect x="44" y="220" width="712" height="240" rx="16" fill="#FFFFFF" stroke="#2D3142" stroke-width="3"/>
+  <text x="68" y="256" fill="#2D3142" font-family="sans-serif" font-weight="800" font-size="18">Learner Reading Progress</text>
+  <text x="732" y="256" fill="#2D3142" opacity="0.6" font-family="monospace" font-size="11" text-anchor="end">PLACEHOLDER • SWAP IMAGE</text>
+
+  <!-- Row 1 -->
+  <rect x="68" y="276" width="664" height="48" rx="8" fill="#F8F9FA"/>
+  <text x="86" y="305" fill="#2D3142" font-family="sans-serif" font-weight="700" font-size="14">Learner 01 — Oral Fluency Level 4</text>
+  <rect x="440" y="293" width="180" height="12" rx="6" fill="#BFC0C0"/>
+  <rect x="440" y="293" width="154" height="12" rx="6" fill="#1A5FD7"/>
+  <text x="644" y="305" fill="#2D3142" font-family="monospace" font-weight="700" font-size="13">86% • 510 XP</text>
+
+  <!-- Row 2 -->
+  <rect x="68" y="334" width="664" height="48" rx="8" fill="#F8F9FA"/>
+  <text x="86" y="363" fill="#2D3142" font-family="sans-serif" font-weight="700" font-size="14">Learner 02 — Guided Phonics Track</text>
+  <rect x="440" y="351" width="180" height="12" rx="6" fill="#BFC0C0"/>
+  <rect x="440" y="351" width="112" height="12" rx="6" fill="#F26327"/>
+  <text x="644" y="363" fill="#2D3142" font-family="monospace" font-weight="700" font-size="13">62% • 290 XP</text>
+
+  <!-- Row 3 -->
+  <rect x="68" y="392" width="664" height="48" rx="8" fill="#F8F9FA"/>
+  <text x="86" y="421" fill="#2D3142" font-family="sans-serif" font-weight="700" font-size="14">Learner 03 — Comprehension Mastery</text>
+  <rect x="440" y="409" width="180" height="12" rx="6" fill="#BFC0C0"/>
+  <rect x="440" y="409" width="168" height="12" rx="6" fill="#1A5FD7"/>
+  <text x="644" y="421" fill="#2D3142" font-family="monospace" font-weight="700" font-size="13">93% • 640 XP</text>
+</svg>

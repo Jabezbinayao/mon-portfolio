@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#FFFFFF"/>
+  <!-- Header -->
+  <rect width="800" height="64" fill="#1A5FD7"/>
+  <text x="36" y="39" fill="#FFFFFF" font-family="sans-serif" font-weight="700" font-size="20">BULIGQuest — Oral Reading &amp; Gamification</text>
+  <rect x="616" y="18" width="152" height="28" rx="14" fill="#2D3142"/>
+  <text x="692" y="37" fill="#FFFFFF" font-family="monospace" font-weight="700" font-size="12" text-anchor="middle">STREAK: 7 DAYS</text>
+
+  <!-- Reading Prompt Box -->
+  <rect x="44" y="96" width="712" height="200" rx="16" fill="#F8F9FA" stroke="#2D3142" stroke-width="3"/>
+  <rect x="68" y="118" width="176" height="26" rx="6" fill="#2D3142"/>
+  <text x="156" y="135" fill="#FFFFFF" font-family="monospace" font-weight="700" font-size="11" text-anchor="middle">READ ALOUD PRACTICE</text>
+  <text x="68" y="184" fill="#2D3142" font-family="sans-serif" font-weight="700" font-size="25">"The morning sun shines brightly</text>
+  <text x="68" y="218" fill="#2D3142" font-family="sans-serif" font-weight="700" font-size="25">over the green hills of Bukidnon."</text>
+  <!-- Waveform bars -->
+  <g fill="#F26327">
+    <rect x="68" y="248" width="10" height="22" rx="5"/>
+    <rect x="86" y="240" width="10" height="30" rx="5"/>
+    <rect x="104" y="234" width="10" height="36" rx="5"/>
+    <rect x="122" y="244" width="10" height="26" rx="5"/>
+    <rect x="140" y="236" width="10" height="34" rx="5"/>
+    <rect x="158" y="246" width="10" height="24" rx="5"/>
+    <rect x="176" y="250" width="10" height="20" rx="5"/>
+  </g>
+  <rect x="576" y="236" width="152" height="40" rx="10" fill="#F26327" stroke="#2D3142" stroke-width="2.5"/>
+  <text x="652" y="261" fill="#FFFFFF" font-family="sans-serif" font-weight="700" font-size="14" text-anchor="middle">Record Reading</text>
+
+  <!-- Achievement Badges Row -->
+  <rect x="44" y="320" width="224" height="140" rx="14" fill="#FFFFFF" stroke="#2D3142" stroke-width="3"/>
+  <circle cx="92" cy="374" r="24" fill="#F26327"/>
+  <text x="92" y="381" fill="#FFFFFF" font-family="sans-serif" font-weight="800" font-size="16" text-anchor="middle">XP</text>
+  <text x="132" y="370" fill="#2D3142" font-family="sans-serif" font-weight="800" font-size="22">+120 XP</text>
+  <text x="132" y="392" fill="#2D3142" opacity="0.7" font-family="sans-serif" font-size="13">Earned Today</text>
+  <text x="68" y="438" fill="#1A5FD7" font-family="monospace" font-weight="700" font-size="12">FLUENCY BONUS</text>
+
+  <rect x="288" y="320" width="224" height="140" rx="14" fill="#FFFFFF" stroke="#2D3142" stroke-width="3"/>
+  <circle cx="336" cy="374" r="24" fill="#1A5FD7"/>
+  <text x="336" y="381" fill="#FFFFFF" font-family="sans-serif" font-weight="800" font-size="18" text-anchor="middle">★</text>
+  <text x="376" y="370" fill="#2D3142" font-family="sans-serif" font-weight="800" font-size="18">Story Hero</text>
+  <text x="376" y="392" fill="#2D3142" opacity="0.7" font-family="sans-serif" font-size="13">Badge Unlocked</text>
+  <text x="312" y="438" fill="#F26327" font-family="monospace" font-weight="700" font-size="12">5 STORIES COMPLETED</text>
+
+  <rect x="532" y="320" width="224" height="140" rx="14" fill="#2D3142"/>
+  <text x="556" y="362" fill="#FFFFFF" font-family="sans-serif" font-weight="700" font-size="17">Class Rank</text>
+  <text x="556" y="402" fill="#F26327" font-family="sans-serif" font-weight="800" font-size="30">Top 3</text>
+  <text x="556" y="438" fill="#BFC0C0" font-family="monospace" font-size="11">PLACEHOLDER • SWAP IMAGE</text>
+</svg>
