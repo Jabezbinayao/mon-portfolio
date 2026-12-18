@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { Maximize2, Layers, ArrowRight } from 'lucide-react';
-import { projectsData, openToWorkData } from '../data/content';
+import { projectsData, openToWorkData, cvData } from '../data/content';
 import Icon from './Icon';
 
 const featureIconMap = {
@@ -285,13 +285,24 @@ export default function Projects({ onOpenLightbox }) {
             </p>
           </div>
 
-          <a
-            href={openToWorkData.ctaHref}
-            className="pop-btn inline-flex shrink-0 items-center gap-2 rounded-xl border-2 border-[#2D3142] bg-[#F26327] px-6 py-3.5 text-base font-extrabold text-[#2D3142] shadow-[4px_4px_0_#2D3142] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1A5FD7]"
-          >
-            <span>{openToWorkData.ctaLabel}</span>
-            <ArrowRight className="h-4 w-4" aria-hidden="true" />
-          </a>
+          <div className="flex flex-wrap items-center gap-3">
+            <a
+              href={cvData.href}
+              download={cvData.filename}
+              className="pop-btn inline-flex shrink-0 items-center gap-2 rounded-xl border-2 border-[#2D3142] bg-white px-5 py-3.5 text-base font-bold text-[#2D3142] shadow-[4px_4px_0_#1A5FD7] hover:bg-[#F8F9FA] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1A5FD7]"
+            >
+              <Icon name="download" size={22} />
+              <span>{cvData.label}</span>
+            </a>
+
+            <a
+              href={openToWorkData.ctaHref}
+              className="pop-btn inline-flex shrink-0 items-center gap-2 rounded-xl border-2 border-[#2D3142] bg-[#F26327] px-6 py-3.5 text-base font-extrabold text-[#2D3142] shadow-[4px_4px_0_#2D3142] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1A5FD7]"
+            >
+              <span>{openToWorkData.ctaLabel}</span>
+              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+            </a>
+          </div>
         </motion.div>
       </div>
     </section>
